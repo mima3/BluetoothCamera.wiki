@@ -1,6 +1,9 @@
 # Bluetoothカメラモニター
 このアプリケーションはAndroid端末のカメラの映像をBluetoothを経由してモニタリングします。  
 
+##入手先
+https://github.com/mima3/BluetoothCamera/wiki/ReleaseNote
+
 ##動作環境
 * Android SDK: 7以上
 * Windows: Windows7
