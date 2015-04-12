@@ -1,6 +1,18 @@
 # Bluetoothカメラモニター
 このアプリケーションはAndroid端末のカメラの映像をBluetoothを経由してモニタリングします。  
 
+##動作環境
+Android SDK: 7以上
+Windows: Windows7
+
+###確認済みの環境
+Android  
+* XPERIA SO-01B
+* XPERIA SO-02G
+
+PC  
+* Windows7 64bit Memory:8G
+
 ## 使い方
 ### PCでカメラを監視する方法
 1.PCと使用するAndroidをペアリングします。  
@@ -39,9 +51,19 @@ PCではカメラに対して以下の操作が行えます。
 
 
 ### Androidでカメラを監視する方法
-1.PCと使用するAndroidをペアリングします。  
+1.使用するAndroid同士をペアリングします。  
 
+2.モニターをするAndroid端末でアプリケーションを起動して、「モニター開始」ボタンを押します。  
+![タイトル](https://raw.githubusercontent.com/mima3/BluetoothCamera/master/images/help0009.png)
 
+3.接続が可能になると下記の画面が表示されます。  
+![タイトル](https://raw.githubusercontent.com/mima3/BluetoothCamera/master/images/help0010.png)
+
+4.監視対象のAndroidでアプリケーションを起動して、モニターを行うAndroid端末を選択します。  
+![タイトル](https://raw.githubusercontent.com/mima3/BluetoothCamera/master/images/help0011.png)
+
+5
+![タイトル](https://raw.githubusercontent.com/mima3/BluetoothCamera/master/images/help0012.png)
 
 ## ドキュメント
 * [インターフェイス](Interface)
