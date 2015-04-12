@@ -2,8 +2,8 @@
 このアプリケーションはAndroid端末のカメラの映像をBluetoothを経由してモニタリングします。  
 
 ##動作環境
-Android SDK: 7以上
-Windows: Windows7
+* Android SDK: 7以上
+* Windows: Windows7
 
 ###確認済みの環境
 Android  
