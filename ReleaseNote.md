@@ -1,4 +1,6 @@
 #リリースノート
+ **Google Playストア**  
+https://play.google.com/store/apps/details?id=jp.ne.needtec.bluetoothcameraclient
 
 |バージョン番号|Android VersionCode|Windows Download|Android Download|日付|備考|
 |:--|:--|:--|:--|:--|:--|
