@@ -62,8 +62,14 @@ PCではカメラに対して以下の操作が行えます。
 4.監視対象のAndroidでアプリケーションを起動して、モニターを行うAndroid端末を選択します。  
 ![タイトル](https://raw.githubusercontent.com/mima3/BluetoothCamera/master/images/help0011.png)
 
-5
+5.カメラのプレビューが表示されて、カメラの画像が転送開始されます。  
 ![タイトル](https://raw.githubusercontent.com/mima3/BluetoothCamera/master/images/help0012.png)
+
+6.データが受信されると、モニター中のAndroidに受信した画像を表示します。  
+![タイトル](https://raw.githubusercontent.com/mima3/BluetoothCamera/master/images/help0013.png)
+
+現在のAndroidのモニターは一度に一台のAndroidしか監視することができません。
 
 ## ドキュメント
 * [インターフェイス](Interface)
+* [リリースノート](ReleaseNote)
